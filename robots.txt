@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adammdnb9.github.io/release-kit/sitemap.xml
